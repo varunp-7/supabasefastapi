@@ -1,0 +1,21 @@
+# Supabase + FastAPI Student Database
+
+A FastAPI project integrated with Supabase to perform CRUD operations on a student database.
+
+## How to Run
+
+1. Clone or extract this folder.
+2. Open terminal in this directory.
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Add your Supabase credentials in `.env` file.
+5. Run the app:
+   ```bash
+   uvicorn main:app --reload
+   ```
+
+## API Documentation
+Once running, open your browser at:
+👉 http://127.0.0.1:8000/docs
